@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Segoe UI Variable Display', 'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'Cascadia Code', 'JetBrains Mono', Consolas, monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+}
+
+/* Authentic Swell Proxy WinUI 3 Dark & Light Theme Tokens (matched to screenshots) */
+.swell-theme-dark {
+  --sw-win-bg: rgba(29, 29, 31, 0.94);
+  --sw-win-inactive: rgba(26, 26, 28, 0.92);
+  --sw-flyout-bg: rgba(43, 43, 46, 0.97);
+  --sw-sheet-bg: rgba(34, 36, 40, 0.88);
+  --sw-card-bg: rgba(255, 255, 255, 0.035);
+  --sw-card-solid: #262629;
+  --sw-row-selected: rgba(255, 255, 255, 0.065);
+  --sw-row-hover: rgba(255, 255, 255, 0.04);
+  --sw-btn-bg: rgba(255, 255, 255, 0.055);
+  --sw-btn-hover: rgba(255, 255, 255, 0.095);
+  --sw-input-bg: rgba(255, 255, 255, 0.055);
+  --sw-divider: rgba(255, 255, 255, 0.075);
+  --sw-stroke: rgba(255, 255, 255, 0.08);
+  --sw-stroke-strong: rgba(255, 255, 255, 0.14);
+  --sw-text-primary: #f5f5f7;
+  --sw-text-secondary: #9ca3af;
+  --sw-text-tertiary: #6b7280;
+  --sw-accent: #4cc2ff;
+  --sw-accent-fg: #081018;
+  color: var(--sw-text-primary);
+}
+
+.swell-theme-light {
+  --sw-win-bg: rgba(247, 248, 250, 0.95);
+  --sw-win-inactive: rgba(241, 243, 246, 0.93);
+  --sw-flyout-bg: rgba(252, 252, 253, 0.98);
+  --sw-sheet-bg: rgba(248, 250, 252, 0.9);
+  --sw-card-bg: rgba(255, 255, 255, 0.82);
+  --sw-card-solid: #ffffff;
+  --sw-row-selected: rgba(15, 23, 42, 0.06);
+  --sw-row-hover: rgba(15, 23, 42, 0.035);
+  --sw-btn-bg: rgba(15, 23, 42, 0.045);
+  --sw-btn-hover: rgba(15, 23, 42, 0.085);
+  --sw-input-bg: rgba(255, 255, 255, 0.9);
+  --sw-divider: rgba(15, 23, 42, 0.075);
+  --sw-stroke: rgba(15, 23, 42, 0.085);
+  --sw-stroke-strong: rgba(15, 23, 42, 0.15);
+  --sw-text-primary: #111827;
+  --sw-text-secondary: #4b5563;
+  --sw-text-tertiary: #9ca3af;
+  --sw-accent: #0078d4;
+  --sw-accent-fg: #ffffff;
+  color: var(--sw-text-primary);
+}
+
+/* Thin WinUI 3 Scrollbars */
+.swell-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+.swell-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.swell-scroll::-webkit-scrollbar-thumb {
+  background: rgba(156, 163, 175, 0.25);
+  border-radius: 999px;
+}
+.swell-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(156, 163, 175, 0.45);
+}
