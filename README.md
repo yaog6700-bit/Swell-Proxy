@@ -37,9 +37,7 @@
 
 ## Interface Preview
 
-![Swell Proxy Showcase](https://cdn.nodeimage.com/i/TU0t63tT5daa13T4xZhKFEMyIZX9BHlY.webp)
-![Swell Proxy Servers](https://cdn.nodeimage.com/i/wHoSE9KYovugx8MiExIYoDSHq2YF5GDC.webp)
-![Swell Proxy Settings](https://cdn.nodeimage.com/i/DYvbJyBcC0cQXNniEcH3bxfwnCedKVZu.webp)
+![mJ8hkew1DGZcsPPXqdkMgXdoAeOJNRFm.webp](https://cdn.nodeimage.com/i/mJ8hkew1DGZcsPPXqdkMgXdoAeOJNRFm.webp)
 
 ## Download & Installation
 
